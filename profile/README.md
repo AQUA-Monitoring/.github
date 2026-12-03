@@ -30,8 +30,8 @@ Links do projeto:
   - A branch atualizada do projeto em desenvolvimento no ano de 2026 é a `dev`.
   - A publicação hospedada no frontend se refere somente à versão antiga do projeto, apresenta na branch `main`, não contendo as alterações requisitadas.
 Usuário Válido(administrador):
-email: a@a.com
-senha: admin123
+email: aqua@aqua.com
+senha: hackathon12345
 
 # 1. Desenvolvimento
 
